@@ -1,0 +1,6 @@
+# Versiones de software
+DEBIAN_VERSION=12
+OPENNEBULA_VERSION=7.0.1
+
+# URL de conexión a OpenNebula
+ONE_XMLRPC=https://opennebula.example.com/RPC2
